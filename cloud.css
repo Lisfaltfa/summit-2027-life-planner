@@ -1,0 +1,29 @@
+.cloud-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:.79rem;line-height:1.4}
+.cloud-row button{font-size:.8rem;padding:7px 11px;min-height:34px;white-space:nowrap}
+.cloud-row [data-cloud-status]{color:var(--muted,#6c7471);flex:1;min-width:90px}
+.cloud-row [data-cloud-status][data-tone="ok"]{color:#32704c}
+.cloud-row [data-cloud-status][data-tone="warn"]{color:#a46e32}
+.cloud-row [data-cloud-status][data-tone="error"]{color:#a44c50}
+#cloudDialog{width:min(490px,calc(100vw - 30px));max-height:90dvh;overflow:auto}
+#cloudDialog .cloud-explanation{font-size:.86rem;line-height:1.55;margin:8px 0 15px;color:var(--muted,#68736b)}
+#cloudDialog .cloud-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;justify-content:flex-end}
+#cloudDialog .cloud-error{font-size:.85rem;color:#a44c50;line-height:1.5;overflow-wrap:anywhere;margin:10px 0}
+#cloudDialog .cloud-account{font-weight:650;overflow-wrap:anywhere}
+#cloudDialog .cloud-warn{background:#fff2dc;color:#76562d;padding:12px;border-radius:10px;font-size:.84rem;line-height:1.5;margin:10px 0}
+#cloudDialog .cloud-actions button:disabled{opacity:.45;cursor:not-allowed}
+#cloudDialog .field{margin-bottom:12px}
+#cloudDialog button{min-height:38px}
+.cloud-gate-row{border-top:1px solid #b2b3b33b;padding-top:12px;margin-top:14px}
+.cloud-gate-row button{width:100%}
+[hidden]{display:none!important}
+
+.cloud-mobile{display:none}
+@media(max-width:750px){
+ .cloud-mobile{display:flex;margin:4px 0 0;justify-content:space-between;gap:6px}
+ .cloud-mobile button{padding:4px 9px;min-height:28px;font-size:11px}
+ .cloud-mobile [data-cloud-status]{font-size:11px}
+}
+@media(min-width:751px) and (max-width:760px){.shell .cloud-mobile{display:flex;margin:4px 0 0}}
+.cloud-auth-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px;border-top:1px solid #aaa4;padding-top:12px}
+.cloud-auth-links button{font-size:.79rem;min-height:34px;padding:6px 10px}
+.cloud-gate-row{display:grid;gap:8px}
