@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7e9ee">
-<title>Summit 2027 · Life Planner</title>
-<meta name="description" content="A cozy mountain-inspired space for your daily plans and 2027 ambitions.">
-<link rel="stylesheet" href="style.css">
+<title>Summit · Life Planner</title>
+<meta name="description" content="A cozy mountain-inspired space for your daily plans and long-term ambitions.">
+<link rel="stylesheet" href="style.css?v=journey2">
 </head>
 <body>
 <section class="summit-gate" id="summitGate" aria-labelledby="gateTitle"><div class="gate-landscape" aria-hidden="true"></div><div class="gate-card"><div class="gate-brand"><span class="brand-mark">⛰</span><span>summit<span class="brand-year">2027</span></span></div><h1 id="gateTitle">Your private base camp</h1><p class="gate-sub" id="gateIntro">Checking encrypted planner…</p><form id="gateForm" hidden><label class="field">Username<input id="gateUser" name="username" type="text" autocomplete="username" autocapitalize="none" required maxlength="40"></label><label class="field">Password<input id="gatePassword" type="password" name="password" autocomplete="current-password" required maxlength="256"></label><label class="field" id="gateConfirmLabel" hidden>Confirm password<input id="gateConfirm" name="confirm" type="password" autocomplete="new-password" maxlength="256"></label><p id="gateError" class="gate-error" role="alert" hidden></p><button type="submit" id="gateSubmit" class="primary">Log in</button></form><p class="gate-note" id="gateNote">Local encrypted planner. No online account or automatic sync.</p></div></section>
@@ -17,13 +17,13 @@
 <main>
 <header class="top"><div><div class="eyebrow" id="topLabel">YOUR BASE CAMP</div><h1 id="pageTitle">Today</h1></div><div class="top-stats" id="stats"></div></header>
 <div id="page"></div>
-<footer>Summit 2027 · Progress, not perfection.</footer>
+<footer>Summit · Progress, not perfection.</footer>
 </main>
 </div>
 <div class="toast" id="toast" role="status"></div>
 <dialog id="dialog"><form id="dialogForm"><div class="modal-head"><h2 id="modalTitle"></h2><button type="button" class="icon-button" onclick="document.getElementById('dialog').close()" aria-label="Close">×</button></div><div id="modalFields"></div><div class="modal-actions"><button type="button" class="secondary" onclick="document.getElementById('dialog').close()">Cancel</button><button type="submit" class="primary">Save</button></div></form></dialog>
 <input id="importFile" type="file" accept="application/json" hidden>
-<script src="app.js" defer></script>
+<script src="app.js?v=journey2" defer></script>
 <script src="extra.js" defer></script>
 <dialog id="securityDialog"><form id="securityForm"><div class="modal-head"><h2 id="securityTitle"></h2><button class="icon-button" type="button" id="securityClose" aria-label="Close">×</button></div><div id="securityFields"></div><p class="gate-error" id="securityError" role="alert" hidden></p><div class="modal-actions"><button type="button" class="secondary" id="securityCancel">Cancel</button><button type="submit" class="primary" id="securitySubmit">Continue</button></div></form></dialog>
 <script src="vault.js" defer></script>
