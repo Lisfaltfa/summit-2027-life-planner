@@ -6,6 +6,38 @@ A pastel mountain-inspired, responsive personal planner that turns everyday prog
 
 [Launch Summit 2027 Life Planner](https://lisfaltfa.github.io/summit-2027-life-planner/)
 
+## Application Screenshots
+
+### Login & Security
+![Login](screenshots/login.png)
+
+### Daily Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Journey & Milestones
+![Journey](screenshots/Journey.png)
+
+### Weekly Planner
+![Weekly Plan](screenshots/Weekly%20Plan.png)
+
+### Goal Management
+![Goals](screenshots/Goals.png)
+
+### Calendar
+![Calendar](screenshots/Calender.png)
+
+### Study Room
+![Study Room](screenshots/Study%20Room.png)
+
+### Thesis Tracker
+![Thesis Tracker](screenshots/Thesis%20Tracker.png)
+
+### Skill Tracker
+![Skill Tracker](screenshots/Skill%20Tracker.png)
+
+### Vision Board
+![Vision Board](screenshots/Vision%20Board.png)
+
 ## Features
 
 - Daily tasks, priorities, habits, notes and weekly planning.
