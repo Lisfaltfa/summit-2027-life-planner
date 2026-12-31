@@ -2,6 +2,10 @@
 
 A pastel mountain-inspired, responsive personal planner that turns everyday progress into a journey toward the summit. Built with HTML, CSS, vanilla JavaScript and the Web Crypto API as an AI-assisted personal project.
 
+## Live Demo
+
+[Launch Summit 2027 Life Planner](https://lisfaltfa.github.io/summit-2027-life-planner/)
+
 ## Features
 
 - Daily tasks, priorities, habits, notes and weekly planning.
